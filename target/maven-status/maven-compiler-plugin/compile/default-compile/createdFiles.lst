@@ -1,0 +1,8 @@
+com\patient\dao\UserDAO.class
+com\patient\controller\PatientServlet.class
+com\patient\model\User.class
+com\patient\util\DBConnection.class
+com\patient\dao\PatientDAO.class
+com\patient\model\Patient.class
+com\patient\controller\LoginServlet.class
+com\patient\controller\LogoutServlet.class
